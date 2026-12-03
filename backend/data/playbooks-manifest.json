@@ -1,5 +1,34 @@
 [
   {
+    "id": "53_LM_VideoWorld_Visual_Intelligence",
+    "title": "VideoWorld Visual Intelligence",
+    "description": "A visual deep-dive playbook on VideoWorld Visual Intelligence.",
+    "tags": [
+      "Playbook",
+      "Visual Guide"
+    ],
+    "coverImage": "https://ik.imagekit.io/insightforge/slide_decks/53_LM_VideoWorld_Visual_Intelligence/1.jpg",
+    "images": [
+      "https://ik.imagekit.io/insightforge/slide_decks/53_LM_VideoWorld_Visual_Intelligence/1.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/53_LM_VideoWorld_Visual_Intelligence/2.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/53_LM_VideoWorld_Visual_Intelligence/3.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/53_LM_VideoWorld_Visual_Intelligence/4.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/53_LM_VideoWorld_Visual_Intelligence/5.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/53_LM_VideoWorld_Visual_Intelligence/6.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/53_LM_VideoWorld_Visual_Intelligence/7.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/53_LM_VideoWorld_Visual_Intelligence/8.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/53_LM_VideoWorld_Visual_Intelligence/9.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/53_LM_VideoWorld_Visual_Intelligence/10.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/53_LM_VideoWorld_Visual_Intelligence/11.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/53_LM_VideoWorld_Visual_Intelligence/12.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/53_LM_VideoWorld_Visual_Intelligence/13.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/53_LM_VideoWorld_Visual_Intelligence/14.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/53_LM_VideoWorld_Visual_Intelligence/15.jpg"
+    ],
+    "totalSlides": 15,
+    "createdAt": 1796297787626
+  },
+  {
     "id": "52_LM_DeepSeek-R1_Reasoning_Revolution",
     "title": "DeepSeek-R1 Reasoning Revolution",
     "description": "A visual deep-dive playbook on DeepSeek-R1 Reasoning Revolution.",

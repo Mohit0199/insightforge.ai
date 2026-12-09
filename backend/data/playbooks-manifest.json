@@ -1,5 +1,34 @@
 [
   {
+    "id": "54_LM_ResearcherBench",
+    "title": "ResearcherBench",
+    "description": "A visual deep-dive playbook on ResearcherBench.",
+    "tags": [
+      "Playbook",
+      "Visual Guide"
+    ],
+    "coverImage": "https://ik.imagekit.io/insightforge/slide_decks/54_LM_ResearcherBench/1.jpg",
+    "images": [
+      "https://ik.imagekit.io/insightforge/slide_decks/54_LM_ResearcherBench/1.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/54_LM_ResearcherBench/2.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/54_LM_ResearcherBench/3.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/54_LM_ResearcherBench/4.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/54_LM_ResearcherBench/5.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/54_LM_ResearcherBench/6.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/54_LM_ResearcherBench/7.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/54_LM_ResearcherBench/8.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/54_LM_ResearcherBench/9.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/54_LM_ResearcherBench/10.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/54_LM_ResearcherBench/11.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/54_LM_ResearcherBench/12.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/54_LM_ResearcherBench/13.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/54_LM_ResearcherBench/14.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/54_LM_ResearcherBench/15.jpg"
+    ],
+    "totalSlides": 15,
+    "createdAt": 1796802637950
+  },
+  {
     "id": "53_LM_VideoWorld_Visual_Intelligence",
     "title": "VideoWorld Visual Intelligence",
     "description": "A visual deep-dive playbook on VideoWorld Visual Intelligence.",

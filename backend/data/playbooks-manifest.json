@@ -1,5 +1,34 @@
 [
   {
+    "id": "57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming",
+    "title": "How DeepSeek Slashes AI Costs by Skimming",
+    "description": "A visual deep-dive playbook on How DeepSeek Slashes AI Costs by Skimming.",
+    "tags": [
+      "Playbook",
+      "Visual Guide"
+    ],
+    "coverImage": "https://ik.imagekit.io/insightforge/slide_decks/57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming/1.jpg",
+    "images": [
+      "https://ik.imagekit.io/insightforge/slide_decks/57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming/1.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming/2.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming/3.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming/4.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming/5.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming/6.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming/7.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming/8.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming/9.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming/10.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming/11.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming/12.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming/13.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming/14.jpg",
+      "https://ik.imagekit.io/insightforge/slide_decks/57_LM_How_DeepSeek_Slashes_AI_Costs_by_Skimming/15.jpg"
+    ],
+    "totalSlides": 15,
+    "createdAt": 1798798544610
+  },
+  {
     "id": "56_LM_How_AI_Tracks_Details_and_Time_in_Long_Videos",
     "title": "How AI Tracks Details and Time in Long Videos",
     "description": "A visual deep-dive playbook on How AI Tracks Details and Time in Long Videos.",
